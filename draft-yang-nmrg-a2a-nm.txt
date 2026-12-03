@@ -4,8 +4,10 @@
 
 Network Working Group                                           D. Lopez
 Internet-Draft                                                Telefonica
-Intended status: Informational                              N. R. Moreno
-Expires: 6 June 2027                                    Deutsche Telekom
+Intended status: Informational                                    S. Yue
+Expires: 6 June 2027                                        China Mobile
+                                                            N. R. Moreno
+                                                        Deutsche Telekom
                                                            L. Tailhardat
                                                                   Orange
                                                                    Q. Ma
@@ -14,12 +16,10 @@ Expires: 6 June 2027                                    Deutsche Telekom
                                                                   Huawei
                                                                S. Prabhu
                                                                    Nokia
-                                                                  S. Yue
-                                                            China Mobile
                                                          3 December 2026
 
 
-             Applicability of A2A to the Network Management
+   MCP/A2A for AIOps: Applicability of A2A to the Network Management
                      draft-yang-nmrg-a2a-nm-latest
 
 Abstract
@@ -987,6 +987,12 @@ Authors' Addresses
    Email: diego.r.lopez@telefonica.com
 
 
+   Shengnan Yue
+   China Mobile
+   China
+   Email: yueshengnan@chinamobile.com
+
+
    Nathalie Romo Moreno
    Deutsche Telekom
    Email: nathalie.romo-moreno@telekom.de
@@ -1015,9 +1021,3 @@ Authors' Addresses
    Shailesh Prabhu
    Nokia
    Email: shailesh.prabhu@nokia.com
-
-
-   Shengnan Yue
-   China Mobile
-   China
-   Email: yueshengnan@chinamobile.com
