@@ -1,5 +1,5 @@
 ---
-title: "Applicability of A2A to the Network Management "
+title: "MCP/A2A for AIOps: Applicability of A2A to the Network Management"
 category: info
 
 docname: draft-yang-nmrg-a2a-nm-latest
@@ -28,6 +28,11 @@ author:
   organization: Telefonica
   email: diego.r.lopez@telefonica.com
  -
+   fullname: Shengnan Yue
+   organization: China Mobile
+   country: China
+   email: yueshengnan@chinamobile.com
+ -
   fullname: Nathalie Romo Moreno
   organization: Deutsche Telekom
   email: nathalie.romo-moreno@telekom.de
@@ -51,11 +56,6 @@ author:
    fullname: Shailesh Prabhu
    organization: Nokia
    email: shailesh.prabhu@nokia.com
- -
-   fullname: Shengnan Yue
-   organization: China Mobile
-   country: China
-   email: yueshengnan@chinamobile.com
 
 contributor:
  -
