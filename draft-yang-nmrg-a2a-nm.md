@@ -51,6 +51,11 @@ author:
    fullname: Shailesh Prabhu
    organization: Nokia
    email: shailesh.prabhu@nokia.com
+ -
+   fullname: Shengnan Yue
+   organization: China Mobile
+   country: China
+   email: yueshengnan@chinamobile.com
 
 contributor:
  -
